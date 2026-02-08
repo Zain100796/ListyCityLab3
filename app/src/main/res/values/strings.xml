@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ListyCityLab3</string>
+    <string name="province">Province</string>
+    <string name="city">City</string>
+    <string name="edit_city">City</string>
+    <string name="edit_province">Province</string>
+</resources>
