@@ -8,7 +8,7 @@
 
     <TextView
         android:id="@+id/city_text"
-        android:layout_width="28dp"
+        android:layout_width="126dp"
         android:layout_height="match_parent"
         android:layout_weight="1"
         android:padding="20dp"
@@ -16,13 +16,13 @@
         android:textSize="30sp">
 
     </TextView>
+
     <TextView
         android:id="@+id/province_text"
-        android:padding="20dp"
-        android:textSize="30sp"
         android:layout_width="0dp"
+        android:layout_height="159dp"
         android:layout_weight="1"
-        android:layout_height="match_parent"
-        android:text="@string/province">
-    </TextView>
+        android:padding="20dp"
+        android:text="@string/province"
+        android:textSize="30sp"></TextView>
 </LinearLayout>

@@ -3,20 +3,20 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical">
+
     <EditText
         android:id="@+id/edit_text_city_text"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_height="113dp"
         android:ems="10"
         android:inputType="text"
-        android:text="@string/edit_city">
-    </EditText>
+        android:text="@string/edit_city"></EditText>
+
     <EditText
         android:id="@+id/edit_text_province_text"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:layout_height="111dp"
         android:ems="10"
         android:inputType="text"
-        android:text="@string/edit_province">
-    </EditText>
+        android:text="@string/edit_province"></EditText>
 </LinearLayout>
